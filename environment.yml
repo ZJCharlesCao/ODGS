@@ -1,0 +1,33 @@
+name: octree_gs
+channels:
+  - pytorch
+  - pyg
+  - conda-forge
+  - defaults
+  - nvidia
+dependencies:
+
+  - python=3.8.19
+  - pip=24.2
+  - pip:
+    # PyTorch 2.1.2 + CUDA 12.1（12.6驱动完全兼容）
+    - --index-url https://download.pytorch.org/whl/cu121
+    - torch==2.1.2+cu121
+    - torchvision==0.16.2+cu121
+    - torchaudio==2.1.2+cu121
+    # PyG scatter（需匹配 torch 和 cuda 版本）
+    - --extra-index-url https://data.pyg.org/whl/torch-2.1.2+cu121.html
+    - torch-scatter
+    # 其余依赖
+    - plyfile
+    - tensorboard
+    - tqdm
+    - einops
+    - wandb
+    - lpips
+    - laspy
+    - jaxtyping
+    - colorama
+    - opencv-python
+    - scikit-learn
+    - git+https://github.com/tongji-rkr/gsplat-2dgs.git

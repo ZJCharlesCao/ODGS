@@ -1,0 +1,2 @@
+ply_path,num_gaussians,gaussian_bytes,frames,build_tree_ms,setup_ms,avg_schedule_ms,avg_transfer_ms,avg_render_ms,avg_save_ms,avg_total_ms,avg_psnr,avg_ssim,avg_lpips
+/data2/zijian/Octree-AnyGS/outputs/360/bicycle/lod_adp_scale/point_cloud/iteration_20000/point_cloud.ply,1853515,268.0009339012633,30,49299.55551074818,63576.222903095186,643.4388820081949,0.10265853876868884,8.709435149406394,843.5149539262056,1612.2349382999043,21.16477015813192,0.5943962742884954,0.37297275016705195
